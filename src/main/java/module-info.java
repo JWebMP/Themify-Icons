@@ -1,5 +1,3 @@
-import com.jwebmp.plugins.themify.icons.implementations.ThemifyIconsInclusionModule;
-
 module com.jwebmp.plugins.themify.icons {
 
 	exports com.jwebmp.plugins.themify.icons;
@@ -10,7 +8,8 @@ module com.jwebmp.plugins.themify.icons {
 
 	provides com.jwebmp.core.services.IPageConfigurator with com.jwebmp.plugins.themify.icons.ThemifyIconsPageConfigurator;
 	provides com.guicedee.client.services.config.IGuiceScanModuleExclusions with com.jwebmp.plugins.themify.icons.implementations.ThemifyIconsExclusionsModule;
-	provides com.guicedee.client.services.config.IGuiceScanModuleInclusions with ThemifyIconsInclusionModule;
 
 	opens com.jwebmp.plugins.themify.icons to tools.jackson.databind, com.jwebmp.core;
+
+    provides com.guicedee.client.services.config.IGuiceScanJarExclusions with com.jwebmp.plugins.themify.icons.implementations.ThemifyIconsExclusionsModule;
 }

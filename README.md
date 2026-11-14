@@ -117,7 +117,6 @@ src/main/java/com/jwebmp/plugins/themify/icons/
 +-- ThemifyIcons.java                   # Enum with 320+ icon constants
 +-- ThemifyIconsPageConfigurator.java   # Auto-registration via ServiceLoader
 +-- implementations/
-    +-- ThemifyIconsInclusionModule.java
     +-- ThemifyIconsExclusionsModule.java
 ```
 
