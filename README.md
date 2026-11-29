@@ -104,7 +104,7 @@ ThemifyIcons.github, ThemifyIcons.facebook, ThemifyIcons.twitter, ThemifyIcons.l
 
 ### Technology Stack
 
-- **Backend**: Java 25 LTS, Maven, GuicedEE (IoC)
+- **Backend**: Java 25 LTS, Maven, Guiced (IoC)
 - **Frontend**: Angular 21, CSS web fonts
 - **Integration**: JWebMP Page Configurators, ServiceLoader SPI
 - **Module System**: JPMS with explicit dependencies
