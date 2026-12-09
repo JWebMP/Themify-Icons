@@ -7,4 +7,5 @@ This plugin declares the following third-party libraries as npm dependencies. Th
 downloaded by the application build and are not redistributed in this artifact; each remains
 under its own licence.
 
-  @line-ui/themify-icons - MIT - https://www.npmjs.com/package/@line-ui/themify-icons
+  @line-ui/themify-icons - Themify font under SIL OFL-1.1, code MIT (npm metadata: MIT) - https://www.npmjs.com/package/@line-ui/themify-icons
+  (a third-party repackaging of the original Themify Icons, which has no official npm package)

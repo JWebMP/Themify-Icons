@@ -18,7 +18,7 @@
     <packaging>jar</packaging>
     <version>2.0.3-SNAPSHOT</version>
     <name>Themify Icons</name>
-    <description>The JWebMP implementation for Themify Icons</description>
+    <description>JWebMP wrapper for the Themify Icons font (npm @line-ui/themify-icons 1.0.0-alpha.0, a repackaging of the original Themify font): type-safe ThemifyIcons constants, the ThemifyIcon component and the npm dependency and stylesheet for Angular builds</description>
     <url>https://github.com/JWebMP/Themify-Icons</url>
     <issueManagement>
         <system>Github</system>

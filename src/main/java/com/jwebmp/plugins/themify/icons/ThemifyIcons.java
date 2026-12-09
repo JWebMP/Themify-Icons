@@ -4,6 +4,11 @@ import com.jwebmp.core.base.interfaces.ICssClassName;
 
 import static com.guicedee.modules.services.jsonrepresentation.json.StaticStrings.*;
 
+/**
+ * The icons of the Themify Icons font as published in the {@code @line-ui/themify-icons} npm package. {@link #toString()}
+ * is the CSS class the package's stylesheet defines for the glyph (for example {@code ti-arrow-up}); constants with a
+ * leading dollar sign are escaped Java keywords.
+ */
 public enum ThemifyIcons implements ICssClassName {
     arrow_up,
     arrow_right,
@@ -226,6 +231,7 @@ public enum ThemifyIcons implements ICssClassName {
     share_alt,
     rocket,
     new_window,
+    window,
     rss,
     rss_alt,
     control_stop,
@@ -359,8 +365,15 @@ public enum ThemifyIcons implements ICssClassName {
 
     private static final String classPrefix = "ti-";
 
+    /**
+     * The CSS class of this icon: the {@code ti-} prefix, the constant name with underscores turned into dashes and the
+     * keyword escape dropped. The stylesheet is case sensitive and defines one capitalised class, {@code ti-Italic}.
+     *
+     * @return the class name, for example {@code ti-arrow-up}
+     */
     @Override
     public String toString() {
-        return classPrefix + name().replace(CHAR_UNDERSCORE, CHAR_DASH).replace(STRING_DOLLAR_ESCAPED, STRING_EMPTY);
+        return classPrefix
+                + name().replace(CHAR_UNDERSCORE, CHAR_DASH).replace("$", STRING_EMPTY);
     }
 }

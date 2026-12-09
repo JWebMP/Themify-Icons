@@ -8,14 +8,14 @@
 ![Angular](https://img.shields.io/badge/Angular-21-DD0031?logo=angular)
 
 <!-- Tech icons row -->
-![Themify Icons](https://img.shields.io/badge/Themify_Icons-3.4-blueviolet)
+![Themify Icons](https://img.shields.io/badge/Themify_Icons-1.0.0--alpha.0-blueviolet)
 ![JWebMP](https://img.shields.io/badge/JWebMP-2.0-0A7)
 
-320+ pixel-perfect, hand-crafted icons inspired by Apple iOS 7 for JWebMP applications. 100% free for personal and commercial use. CSS web font rendering with `ti-` class prefix.
+352 pixel-perfect, hand-crafted icons inspired by Apple iOS 7 for JWebMP applications. 100% free for personal and commercial use. CSS web font rendering with `ti-` class prefix.
 
 Built on [Themify Icons](https://themify.me/themify-icons) � [Angular 21](https://angular.dev/) � [JWebMP Core](https://jwebmp.com/) � JPMS module `com.jwebmp.plugins.themify.icons` � Java 25+
 
-**Version: 3.4** � Complete icon set with type-safe Java enum API.
+**@line-ui/themify-icons: 1.0.0-alpha.0** � Complete icon set with type-safe Java enum API.
 
 ## Installation
 
@@ -226,7 +226,7 @@ mvn clean test
 
 | Aspect | Status |
 |--------|--------|
-| **Version** | 3.4 / 2.0.0-SNAPSHOT |
+| **Version** | @line-ui/themify-icons 1.0.0-alpha.0 / 2.0.3-SNAPSHOT |
 | **Icons** | 320+ complete |
 | **Java** | 25 LTS (required) |
 | **Build** | Passing |

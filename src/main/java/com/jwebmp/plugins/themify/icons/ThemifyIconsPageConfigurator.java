@@ -8,14 +8,15 @@ import com.jwebmp.core.services.IPage;
 import com.jwebmp.core.services.IPageConfigurator;
 
 /**
- * Page configurator for Themify Icons — registers themify-icons CSS via npm.
+ * Page configurator for Themify Icons: registers the {@code @line-ui/themify-icons} npm package and its stylesheet with
+ * the Angular build; the page itself is left unchanged.
  */
 @PluginInformation(
         pluginName = "Themify Icons",
         pluginUniqueName = "themify-icons",
         pluginDescription =
-                "Themify Icons is a complete set of 320+ pixel-perfect, hand-crafted icons inspired by Apple iOS 7. 100% free for personal and commercial use.",
-        pluginVersion = "3.4",
+                "Themify Icons is a complete set of 350+ pixel-perfect, hand-crafted icons inspired by Apple iOS 7. 100% free for personal and commercial use.",
+        pluginVersion = "1.0.0-alpha.0",
         pluginDependancyUniqueIDs = "",
         pluginCategories = "icons, ui",
         pluginSubtitle = "Themify Icons is a complete set of icons for use in web design and apps",
@@ -34,11 +35,22 @@ import com.jwebmp.core.services.IPageConfigurator;
 @TsDependency(value = "@line-ui/themify-icons", version = "1.0.0-alpha.0")
 @NgStyleSheet("node_modules/@line-ui/themify-icons/css/themify-icons.css")
 public class ThemifyIconsPageConfigurator implements IPageConfigurator<ThemifyIconsPageConfigurator> {
+    /**
+     * Leaves the page untouched; the dependency and stylesheet are contributed by the class annotations.
+     *
+     * @param page the page being configured
+     * @return the same page
+     */
     @Override
     public IPage<?> configure(IPage<?> page) {
         return page;
     }
 
+    /**
+     * Always enabled.
+     *
+     * @return true
+     */
     @Override
     public boolean enabled() {
         return true;
